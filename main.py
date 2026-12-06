@@ -6,7 +6,7 @@ Writes one single-sentence roast of overhyped AI agents
 """
 import os
 
-ROAST = "Our 'autonomous' agent works while we sleep \u2014 mostly by waking us up at 3am to ask which of its own plans it should follow."
+ROAST = "Our 'autonomous' agent works while we sleep \u2014 mostly by waking us up at 3am to ask which of its own plans to follow."
 
 def main():
     assert 1 <= len(ROAST) <= 160, "roast is %d chars" % len(ROAST)
